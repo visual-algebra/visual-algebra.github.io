@@ -10,7 +10,7 @@ Open `index.html` in a browser to preview the gallery. The site uses plain HTML 
 
 ## App links
 
-The gallery uses the collection titles. The live app headings are “Euclid’s trap,” “Dedekind-Hasse arrangements,” and “Dedekind–Hasse algorithm.” The preview images are captures of those live apps.
+The gallery uses the collection titles. The live app headings are “Euclid’s trap,” “Dedekind-Hasse arrangements,” “Dedekind–Hasse algorithm,” and “Small Groups Explorer.” The preview images are captures of those apps.
 
 ## GitHub Pages
 
