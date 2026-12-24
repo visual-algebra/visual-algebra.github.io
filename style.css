@@ -217,3 +217,11 @@ footer a:hover {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+.intro { text-align: center }
+.title-row { display: flex; align-items: center; justify-content: center; gap: clamp(.65rem, 2vw, 1.65rem) }
+.title-row h1 { font-size: clamp(1.9rem, 8vw, 6.25rem) }
+.title-row > svg, .title-row .brand-mark { flex: none; width: clamp(1.75rem, 5vw, 3.75rem); height: clamp(1.75rem, 5vw, 3.75rem); margin: 0 }
+.title-row > svg { display: block }
+.title-row .brand-mark span { box-sizing: border-box; top: 17.5%; left: 5%; width: 65%; height: 65% }
+.title-row .brand-mark span + span { left: 30% }
