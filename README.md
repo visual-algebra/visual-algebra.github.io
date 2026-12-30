@@ -10,7 +10,7 @@ Open `index.html` in a browser to preview the gallery. The site uses plain HTML 
 
 ## App links
 
-The gallery uses the collection titles. The live app headings are “Euclid’s trap,” “Division covers,” “Generalized division algorithms,” and “Small Groups Explorer.” The preview images are captures of those apps.
+The gallery uses the collection titles. The live app headings are “Euclid’s trap,” “Division covers,” “Beyond Euclid,” and “Small Groups Explorer.” The preview images are captures of those apps.
 
 ## GitHub Pages
 
